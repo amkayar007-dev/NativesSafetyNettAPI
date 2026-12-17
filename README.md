@@ -1,6 +1,6 @@
 # Natives API
 
-The Spring Boot backend for NativesSafetyNettAPI. It loads a list of places (cafes, shops, clinics and so on) extracted from OpenStreetMap into memory at startup and serves them over a small REST API: suggest-as-you-type by name, lookup by id, nearby and map-box searches, and reverse lookup. The [*NativesSafetyNett frontend*](https://github.com/your-org/nativessafetynett-frontend) is a React demo client for it.   
+The Spring Boot backend for NativesSafetyNettAPI. It loads a list of places (cafes, shops, clinics and so on) extracted from OpenStreetMap into memory at startup and serves them over a small REST API: suggest-as-you-type by name, lookup by id, nearby and map-box searches, and reverse lookup. The [*NativesSafetyNett frontend*](https://github.com/amkayar007-dev/nativessafetynett) is a React demo client for it.   
 
 Everything runs in memory. There's no database and no external search engine; the index is rebuilt from a flat TSV file every time the app starts. The Java code lives under `com.natives.api`.
 
